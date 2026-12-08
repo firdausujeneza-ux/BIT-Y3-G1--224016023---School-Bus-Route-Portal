@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 300" width="100%" height="100%">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="60%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#f0f9ff"/>
+    </linearGradient>
+    <linearGradient id="busGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#eab308"/>
+    </linearGradient>
+    <linearGradient id="roadGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sky Background -->
+  <rect width="500" height="220" fill="url(#skyGrad)"/>
+  
+  <!-- Clouds -->
+  <path d="M 60 70 Q 80 50 110 60 Q 130 40 160 55 Q 180 75 160 85 L 60 85 Z" fill="#ffffff" opacity="0.85"/>
+  <path d="M 330 50 Q 350 35 375 42 Q 395 28 420 40 Q 435 55 420 65 L 330 65 Z" fill="#ffffff" opacity="0.85"/>
+
+  <!-- City Skyline / School Silhouette in background -->
+  <polygon points="40,220 40,160 70,160 70,180 110,180 110,140 140,140 140,220" fill="#94a3b8" opacity="0.4"/>
+  <polygon points="360,220 360,150 390,130 420,150 420,220" fill="#94a3b8" opacity="0.4"/>
+  <!-- School Flag -->
+  <line x1="390" y1="130" x2="390" y2="110" stroke="#64748b" stroke-width="2"/>
+  <polygon points="390,110 405,116 390,122" fill="#ef4444"/>
+
+  <!-- Road -->
+  <rect y="210" width="500" height="90" fill="url(#roadGrad)"/>
+  <!-- Road Markings -->
+  <line x1="30" y1="255" x2="90" y2="255" stroke="#f8fafc" stroke-width="5" stroke-dasharray="25,20"/>
+  <line x1="120" y1="255" x2="200" y2="255" stroke="#f8fafc" stroke-width="5" stroke-dasharray="25,20"/>
+  <line x1="230" y1="255" x2="320" y2="255" stroke="#f8fafc" stroke-width="5" stroke-dasharray="25,20"/>
+  <line x1="350" y1="255" x2="470" y2="255" stroke="#f8fafc" stroke-width="5" stroke-dasharray="25,20"/>
+
+  <!-- School Bus -->
+  <!-- Shadow -->
+  <ellipse cx="250" cy="245" rx="160" ry="12" fill="#1e293b" opacity="0.4"/>
+
+  <!-- Bus Body -->
+  <rect x="110" y="115" width="280" height="105" rx="20" fill="url(#busGrad)"/>
+  
+  <!-- Bus Front Curve Trim -->
+  <path d="M 370 125 Q 390 145 390 180 L 390 220 L 360 220 Z" fill="#eab308"/>
+
+  <!-- Black Accent Stripes -->
+  <rect x="110" y="180" width="280" height="10" fill="#1e293b"/>
+  <rect x="110" y="196" width="280" height="6" fill="#1e293b"/>
+
+  <!-- Windows -->
+  <rect x="125" y="125" width="35" height="42" rx="4" fill="#0284c7" stroke="#1e293b" stroke-width="2"/>
+  <rect x="168" y="125" width="38" height="42" rx="4" fill="#0284c7" stroke="#1e293b" stroke-width="2"/>
+  <rect x="214" y="125" width="38" height="42" rx="4" fill="#0284c7" stroke="#1e293b" stroke-width="2"/>
+  <rect x="260" y="125" width="38" height="42" rx="4" fill="#0284c7" stroke="#1e293b" stroke-width="2"/>
+  <rect x="306" y="125" width="38" height="42" rx="4" fill="#0284c7" stroke="#1e293b" stroke-width="2"/>
+  <!-- Front Windshield -->
+  <path d="M 352 125 L 380 125 Q 388 138 388 167 L 352 167 Z" fill="#0284c7" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Window Reflections -->
+  <line x1="130" y1="130" x2="145" y2="160" stroke="#bae6fd" stroke-width="2" opacity="0.7"/>
+  <line x1="175" y1="130" x2="190" y2="160" stroke="#bae6fd" stroke-width="2" opacity="0.7"/>
+  <line x1="220" y1="130" x2="235" y2="160" stroke="#bae6fd" stroke-width="2" opacity="0.7"/>
+  <line x1="266" y1="130" x2="281" y2="160" stroke="#bae6fd" stroke-width="2" opacity="0.7"/>
+  <line x1="312" y1="130" x2="327" y2="160" stroke="#bae6fd" stroke-width="2" opacity="0.7"/>
+  <line x1="358" y1="130" x2="376" y2="160" stroke="#bae6fd" stroke-width="2" opacity="0.7"/>
+
+  <!-- Text: SCHOOL BUS -->
+  <rect x="180" y="98" width="140" height="20" rx="4" fill="#1e293b"/>
+  <text x="250" y="112" fill="#facc15" font-family="Arial, sans-serif" font-weight="900" font-size="11" text-anchor="middle" letter-spacing="1">SCHOOL BUS</text>
+
+  <!-- Headlights & Bumpers -->
+  <rect x="382" y="185" width="10" height="16" rx="3" fill="#fef08a" stroke="#ca8a04" stroke-width="1"/>
+  <rect x="105" y="195" width="8" height="14" rx="2" fill="#ef4444"/>
+  <rect x="380" y="212" width="14" height="12" rx="3" fill="#334155"/>
+  <rect x="104" y="212" width="12" height="12" rx="3" fill="#334155"/>
+
+  <!-- Wheels -->
+  <!-- Left Wheel -->
+  <circle cx="165" cy="225" r="26" fill="#1e293b"/>
+  <circle cx="165" cy="225" r="14" fill="#94a3b8"/>
+  <circle cx="165" cy="225" r="6" fill="#475569"/>
+
+  <!-- Right Wheel -->
+  <circle cx="335" cy="225" r="26" fill="#1e293b"/>
+  <circle cx="335" cy="225" r="14" fill="#94a3b8"/>
+  <circle cx="335" cy="225" r="6" fill="#475569"/>
+</svg>
