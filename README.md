@@ -150,3 +150,5 @@ Administrators can navigate directly to the **Test Plan** menu at `/tests` insid
 - **Registration Number**: 224016023
 - **Repository Naming Format**: `BIT-Y3-G1-224016023-SchoolBusRoute`
 - **GitHub Collaborator**: `bemmy2005`
+## DEMO VIDEO
+https://drive.google.com/file/d/1Wp5fspby1oLgU9PjxpmTHcPk5MWQj6v4/view?usp=sharing
